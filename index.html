@@ -463,6 +463,7 @@ track.addEventListener("scroll", () => { const i = Math.round(track.scrollLeft /
 document.getElementById("faqs").innerHTML = faqs.map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
 
 const ways = [
+  ["Book a workshop", SETTINGS.bookKids, SETTINGS.bookKids ? "Pick a date and pay online" : ""],
   ["Message us on Facebook", SETTINGS.messenger, SETTINGS.messenger ? "Usually the fastest reply" : ""],
   ["Email", SETTINGS.email ? "mailto:" + SETTINGS.email : "", SETTINGS.email],
   ["Call or text", SETTINGS.phone ? "tel:" + SETTINGS.phone.replace(/\s/g,"") : "", SETTINGS.phone],
